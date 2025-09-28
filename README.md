@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm Adam, right now I am primarily working with TypeScript/Express/PostgreSQL and React.
 <!--
 **AdamJZac/AdamJZac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
